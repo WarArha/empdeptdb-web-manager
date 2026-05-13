@@ -39,7 +39,7 @@ The system demonstrates backend database handling using PHP classes, SQL queries
 ## Folder Structure
 
 ```text
-managemet_sys/
+i240633_A_lab10/
 │
 ├── index.php
 ├── config.php
